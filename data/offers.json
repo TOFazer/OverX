@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:18:58.162103Z",
+  "generated_at": "2026-11-28T21:54:34.192297Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -237,6 +237,23 @@
       "image": "https://www.gamerpower.com/offers/1b/6938dcde2d35c.jpg",
       "price_original": "N/A",
       "expires_at": "2026-12-09T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3864",
+      "title": "The Sims 4: Free Maker Packs",
+      "description": "Get 8 weeks of free content in The Sims 4! From November 26 to January 14, log in to The Sims 4 each day to claim a free Maker Pack from the Marketplace (13 packs total). Don’t miss a day if you want to collect them all!",
+      "type": "dlc",
+      "type_label": "DLC / extension",
+      "platform": "other",
+      "platform_label": "PC, Playstation 4, Xbox One",
+      "store": "PC, Playstation 4, Xbox One",
+      "url": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
+      "image": "https://www.gamerpower.com/offers/1b/6b0b2d2319878.jpg",
+      "price_original": "N/A",
+      "expires_at": "2026-12-14T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
