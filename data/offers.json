@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:09:57.078058Z",
+  "generated_at": "2026-11-29T20:40:36.762603Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -49,6 +49,23 @@
       "url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
       "price_original": "$4.99",
+      "expires_at": "2026-12-02T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3865",
+      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
+      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "other",
+      "platform_label": "PC, Itch.io, DRM-Free",
+      "store": "PC, Itch.io, DRM-Free",
+      "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
+      "price_original": "$3.99",
       "expires_at": "2026-12-02T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
