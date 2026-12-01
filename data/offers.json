@@ -1,42 +1,8 @@
 {
-  "generated_at": "2026-11-30T11:53:43.179993Z",
+  "generated_at": "2026-12-01T02:31:42.900207Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3860",
-      "title": "Dead Age 2 (GOG) Giveaway",
-      "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "gog",
-      "platform_label": "GOG",
-      "store": "PC, GOG, DRM-Free",
-      "url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-      "price_original": "$17.99",
-      "expires_at": "2026-11-30T14:40:09Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
-    {
-      "id": "gamerpower-2478",
-      "title": "Boots Quest DX (itch.io) Giveaway",
-      "description": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "other",
-      "platform_label": "PC, Itch.io",
-      "store": "PC, Itch.io",
-      "url": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg",
-      "price_original": "$9.99",
-      "expires_at": "2026-11-30T23:59:59Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "gamerpower-3852",
       "title": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
