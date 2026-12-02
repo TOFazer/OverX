@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:57:58.623611Z",
+  "generated_at": "2026-12-02T16:15:11.149333Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -169,6 +169,23 @@
       "image": "https://www.gamerpower.com/offers/1b/6aff32359a14c.jpg",
       "price_original": "N/A",
       "expires_at": "2026-12-04T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3866",
+      "title": "Overclocked: A History of Violence (GOG) Giveaway",
+      "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "gog",
+      "platform_label": "GOG",
+      "store": "PC, GOG, DRM-Free",
+      "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
+      "price_original": "$14.99",
+      "expires_at": "2026-12-05T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
