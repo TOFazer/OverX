@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-06T08:58:50.268051Z",
+  "generated_at": "2026-12-06T17:58:31.215358Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3863",
-      "title": "Lonely in the Winter (itch.io) Giveaway",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "other",
-      "platform_label": "PC, Itch.io, DRM-Free",
-      "store": "PC, Itch.io, DRM-Free",
-      "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "price_original": "$2.99",
-      "expires_at": "2026-12-06T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "gamerpower-3825",
       "title": "MAFIA HOTEL (Epic Games) Giveaway",
