@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-05T19:22:13.557516Z",
+  "generated_at": "2026-12-06T01:16:44.402761Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3866",
-      "title": "Overclocked: A History of Violence (GOG) Giveaway",
-      "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "gog",
-      "platform_label": "GOG",
-      "store": "PC, GOG, DRM-Free",
-      "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
-      "price_original": "$14.99",
-      "expires_at": "2026-12-05T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "gamerpower-3863",
       "title": "Lonely in the Winter (itch.io) Giveaway",
