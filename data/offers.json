@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:17:33.225441Z",
+  "generated_at": "2026-12-08T20:56:02.658313Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -610,23 +610,6 @@
       "url": "https://www.gamerpower.com/open/destiny-2-free-emblem-codes",
       "image": "https://www.gamerpower.com/offers/1b/5ec5099cc1698.jpg",
       "price_original": "N/A",
-      "expires_at": null,
-      "availability": "unknown",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
-    {
-      "id": "gamerpower-1294",
-      "title": "Die Young (IndieGala) Giveaway",
-      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "other",
-      "platform_label": "PC, DRM-Free",
-      "store": "PC, DRM-Free",
-      "url": "https://www.gamerpower.com/open/die-young",
-      "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
-      "price_original": "$19.99",
       "expires_at": null,
       "availability": "unknown",
       "is_permanent": false,
