@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:19:16.221083Z",
+  "generated_at": "2026-12-10T09:59:55.162461Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -140,6 +140,23 @@
       "source": "GamerPower"
     },
     {
+      "id": "gamerpower-3878",
+      "title": "TTPK (Stove) Giveaway",
+      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "other",
+      "platform_label": "PC",
+      "store": "PC",
+      "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
+      "price_original": "$2.99",
+      "expires_at": "2026-12-22T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
       "id": "gamerpower-3868",
       "title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway",
       "description": "Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear! Please note the base game 3on3 FreeStyle: Rebound (free-to-play) is required to enjoy this DLC content.",
@@ -220,6 +237,40 @@
       "image": "https://www.gamerpower.com/offers/1b/62ab8480b0e8f.jpg",
       "price_original": "N/A",
       "expires_at": "2026-12-31T23:59:59Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3877",
+      "title": "PInlody Midnight Gold (Epic Games) Giveaway",
+      "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "epic",
+      "platform_label": "Epic Games Store",
+      "store": "PC, Epic Games Store",
+      "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+      "price_original": "$4.99",
+      "expires_at": "2027-01-09T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3876",
+      "title": "Wondering Heart (Epic Games) Giveaway",
+      "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "epic",
+      "platform_label": "Epic Games Store",
+      "store": "PC, Epic Games Store",
+      "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+      "price_original": "$4.99",
+      "expires_at": "2027-01-09T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
