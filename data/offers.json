@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:36:34.810442Z",
+  "generated_at": "2026-12-11T20:11:34.387045Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -271,6 +271,23 @@
       "image": "https://www.gamerpower.com/offers/1b/62ab8480b0e8f.jpg",
       "price_original": "N/A",
       "expires_at": "2026-12-31T23:59:59Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-1482",
+      "title": "Will Glow the Wisp (itchio) Giveaway",
+      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "other",
+      "platform_label": "PC, Itch.io, DRM-Free",
+      "store": "PC, Itch.io, DRM-Free",
+      "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+      "price_original": "$2.99",
+      "expires_at": "2027-01-05T23:59:59Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
