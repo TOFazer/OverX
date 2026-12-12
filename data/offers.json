@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-11T20:11:34.387045Z",
+  "generated_at": "2026-12-12T10:35:24.360519Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-1302",
-      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
-      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "steam",
-      "platform_label": "Steam",
-      "store": "PC, Steam",
-      "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-      "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
-      "price_original": "$14.99",
-      "expires_at": "2026-12-11T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "gamerpower-3881",
       "title": "Dying Light - Hellraid (Epic Games) Giveaway",
