@@ -1,42 +1,8 @@
 {
-  "generated_at": "2026-12-12T10:35:24.360519Z",
+  "generated_at": "2026-12-13T02:23:25.837053Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3881",
-      "title": "Dying Light - Hellraid (Epic Games) Giveaway",
-      "description": "Claim your free Dying Light - Hellraid (DLC) via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
-      "type": "dlc",
-      "type_label": "DLC / extension",
-      "platform": "epic",
-      "platform_label": "Epic Games Store",
-      "store": "PC, Epic Games Store",
-      "url": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b1b441ce355a.jpg",
-      "price_original": "$9.99",
-      "expires_at": "2026-12-12T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
-    {
-      "id": "gamerpower-3882",
-      "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
-      "description": "Score Dying Light: The Beast - Action Hero Essentials (DLC) for free via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
-      "type": "dlc",
-      "type_label": "DLC / extension",
-      "platform": "epic",
-      "platform_label": "Epic Games Store",
-      "store": "PC, Epic Games Store",
-      "url": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b1b4562127e4.jpg",
-      "price_original": "$9.99",
-      "expires_at": "2026-12-12T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "gamerpower-3873",
       "title": "Julai (Epic Games) Giveaway",
