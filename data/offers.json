@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:56:42.346452Z",
+  "generated_at": "2026-12-16T21:12:38.238852Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -67,6 +67,23 @@
       "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
       "price_original": "$39.99",
       "expires_at": "2026-12-17T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3829",
+      "title": "MOLOKAUST (itch.io) Giveaway",
+      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "other",
+      "platform_label": "PC, Itch.io, DRM-Free",
+      "store": "PC, Itch.io, DRM-Free",
+      "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+      "price_original": "$10.00",
+      "expires_at": "2026-12-20T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
