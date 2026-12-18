@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:54:50.391028Z",
+  "generated_at": "2026-12-18T15:50:24.728313Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -38,6 +38,23 @@
       "source": "GamerPower"
     },
     {
+      "id": "gamerpower-2994",
+      "title": "Breathedge (Steam) Key Giveaway",
+      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "steam",
+      "platform_label": "Steam",
+      "store": "PC, Steam",
+      "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
+      "price_original": "$24.99",
+      "expires_at": "2026-12-19T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
       "id": "gamerpower-3829",
       "title": "MOLOKAUST (itch.io) Giveaway",
       "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
@@ -50,6 +67,23 @@
       "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
       "price_original": "$10.00",
       "expires_at": "2026-12-20T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3894",
+      "title": "Circle Empires (GOG) Giveaway",
+      "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "gog",
+      "platform_label": "GOG",
+      "store": "PC, GOG",
+      "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+      "price_original": "$8.99",
+      "expires_at": "2026-12-21T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
