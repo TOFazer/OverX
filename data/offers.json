@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-19T19:52:50.523639Z",
+  "generated_at": "2026-12-19T23:10:12.494676Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3897",
-      "title": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
-      "description": "Agent 47 has a new contract, and it costs nothing. The Undying Pack (DLC) for HITMAN World of Assassination is free to keep on Steam until December 19. Unlock cosmetics inspired by The Undying Elusive Target and permanent access to The Oroborous, a three-level Arcade contract. Base game required.",
-      "type": "dlc",
-      "type_label": "DLC / extension",
-      "platform": "steam",
-      "platform_label": "Steam",
-      "store": "PC, Steam",
-      "url": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b2575b8896ee.jpg",
-      "price_original": "$4.99",
-      "expires_at": "2026-12-19T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "epic-72467132b3e742c79481a79eaf6c9acc",
       "title": "1000xRESIST",
