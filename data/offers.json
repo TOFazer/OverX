@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-21T19:33:40.480825Z",
+  "generated_at": "2026-12-22T01:54:11.934892Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3894",
-      "title": "Circle Empires (GOG) Giveaway",
-      "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "gog",
-      "platform_label": "GOG",
-      "store": "PC, GOG",
-      "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
-      "price_original": "$8.99",
-      "expires_at": "2026-12-21T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "epic-74af9838712c44f7a8c3fd70a42b8acb",
       "title": "Demonic Mahjong",
