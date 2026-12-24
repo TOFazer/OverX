@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-23T21:38:29.380217Z",
+  "generated_at": "2026-12-24T01:58:38.090149Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3878",
-      "title": "TTPK (Stove) Giveaway",
-      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "other",
-      "platform_label": "PC",
-      "store": "PC",
-      "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
-      "price_original": "$2.99",
-      "expires_at": "2026-12-23T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "epic-86cc1add6fcb4338a3507126ecb8c12b",
       "title": "Fortune Seller",
