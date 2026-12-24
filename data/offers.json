@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-24T08:58:39.530942Z",
+  "generated_at": "2026-12-24T16:36:48.931431Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "epic-86cc1add6fcb4338a3507126ecb8c12b",
-      "title": "Fortune Seller",
-      "description": "Fortune Seller",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "epic",
-      "platform_label": "Epic Games Store",
-      "store": "Epic Games Store",
-      "url": "https://store.epicgames.com/fr/p/fortune-seller-218103",
-      "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-      "price_original": "0",
-      "expires_at": "2026-12-24T16:00:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "Epic Games Store"
-    },
     {
       "id": "gamerpower-3907",
       "title": "Fortune Seller (Epic Games) Giveaway",
@@ -53,6 +36,23 @@
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
+    },
+    {
+      "id": "epic-b515df1279a240a493e3841f3e6a0dc3",
+      "title": "Sea of Stars: Sunset Edition",
+      "description": "Sea of Stars: Sunset Edition",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "epic",
+      "platform_label": "Epic Games Store",
+      "store": "Epic Games Store",
+      "url": "https://store.epicgames.com/fr/p/sea-of-stars-sunset-edition-c9cf97",
+      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+      "price_original": "0",
+      "expires_at": "2026-12-25T16:00:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "Epic Games Store"
     },
     {
       "id": "gamerpower-3903",
