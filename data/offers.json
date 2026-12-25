@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:40:22.024208Z",
+  "generated_at": "2026-12-25T21:39:48.323304Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -1375,23 +1375,6 @@
       "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
       "price_original": "$29.99",
-      "expires_at": null,
-      "availability": "unknown",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
-    {
-      "id": "gamerpower-3316",
-      "title": "Leaper (IndieGala) Giveaway",
-      "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "other",
-      "platform_label": "PC, DRM-Free",
-      "store": "PC, DRM-Free",
-      "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-      "price_original": "$4.99",
       "expires_at": null,
       "availability": "unknown",
       "is_permanent": false,
