@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:50:33.910517Z",
+  "generated_at": "2026-12-26T08:46:47.336892Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -339,6 +339,23 @@
       "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
       "price_original": "$2.99",
       "expires_at": "2027-01-01T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3555",
+      "title": "Together After Dark (Epic Games) Giveaway",
+      "description": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "epic",
+      "platform_label": "Epic Games Store",
+      "store": "PC, Epic Games Store",
+      "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "price_original": "$2.99",
+      "expires_at": "2027-01-02T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
