@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-27T16:40:49.824205Z",
+  "generated_at": "2026-12-27T21:07:05.335777Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3903",
-      "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
-      "description": "A new airbender just dropped into the roster. The Tagah Character Pack (DLC) for Avatar Legends: The Fighting Game is free on Steam until December 27, and claiming it now keeps him forever. Tagah is a powerhouse who commands the skies with long-forgotten airbending techniques, and the pack also includes 10 alternate colors and a unique HUD. Base game required.",
-      "type": "dlc",
-      "type_label": "DLC / extension",
-      "platform": "steam",
-      "platform_label": "Steam",
-      "store": "PC, Steam",
-      "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
-      "price_original": "$6.99",
-      "expires_at": "2026-12-27T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "epic-c44e9c5a41fd409baca8acb28887ecd8",
       "title": "Monument Valley 3",
@@ -36,6 +19,23 @@
       "availability": "temporary",
       "is_permanent": false,
       "source": "Epic Games Store"
+    },
+    {
+      "id": "gamerpower-3903",
+      "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
+      "description": "A new airbender just dropped into the roster. The Tagah Character Pack (DLC) for Avatar Legends: The Fighting Game is free on Steam until December 27, and claiming it now keeps him forever. Tagah is a powerhouse who commands the skies with long-forgotten airbending techniques, and the pack also includes 10 alternate colors and a unique HUD. Base game required.",
+      "type": "dlc",
+      "type_label": "DLC / extension",
+      "platform": "steam",
+      "platform_label": "Steam",
+      "store": "PC, Steam",
+      "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+      "price_original": "$6.99",
+      "expires_at": "2026-12-28T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
     },
     {
       "id": "gamerpower-3910",
