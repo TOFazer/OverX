@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-30T16:16:30.214500Z",
+  "generated_at": "2026-12-30T22:14:50.843966Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3920",
-      "title": "The Survivalists (Epic Games) Giveaway",
-      "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "epic",
-      "platform_label": "Epic Games Store",
-      "store": "PC, Epic Games Store",
-      "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-      "price_original": "$24.99",
-      "expires_at": "2026-12-30T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "epic-59e442a7230d4f5ea04d51c79d4eda1e",
       "title": "Another Crab's Treasure",
@@ -36,6 +19,23 @@
       "availability": "temporary",
       "is_permanent": false,
       "source": "Epic Games Store"
+    },
+    {
+      "id": "gamerpower-3922",
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "epic",
+      "platform_label": "Epic Games Store",
+      "store": "PC, Epic Games Store",
+      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "price_original": "$29.99",
+      "expires_at": "2026-12-31T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
     },
     {
       "id": "gamerpower-3886",
