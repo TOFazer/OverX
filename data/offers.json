@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-29T19:13:58.067298Z",
+  "generated_at": "2026-12-30T00:49:19.791752Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "gamerpower-3915",
-      "title": "The Seven Enchantments (Epic Games) Giveaway",
-      "description": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "epic",
-      "platform_label": "Epic Games Store",
-      "store": "PC, Epic Games Store",
-      "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-      "price_original": "$9.99",
-      "expires_at": "2026-12-29T23:59:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "GamerPower"
-    },
     {
       "id": "epic-6530149f2d574e2a923fe059027e1473",
       "title": "The Survivalists",
