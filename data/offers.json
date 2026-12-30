@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-30T08:00:06.498925Z",
+  "generated_at": "2026-12-30T16:16:30.214500Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
-    {
-      "id": "epic-6530149f2d574e2a923fe059027e1473",
-      "title": "The Survivalists",
-      "description": "The Survivalists",
-      "type": "game",
-      "type_label": "Jeu complet",
-      "platform": "epic",
-      "platform_label": "Epic Games Store",
-      "store": "Epic Games Store",
-      "url": "https://store.epicgames.com/fr/p/the-survivalists-a43bfc",
-      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
-      "price_original": "0",
-      "expires_at": "2026-12-30T16:00:00Z",
-      "availability": "temporary",
-      "is_permanent": false,
-      "source": "Epic Games Store"
-    },
     {
       "id": "gamerpower-3920",
       "title": "The Survivalists (Epic Games) Giveaway",
@@ -36,6 +19,23 @@
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
+    },
+    {
+      "id": "epic-59e442a7230d4f5ea04d51c79d4eda1e",
+      "title": "Another Crab's Treasure",
+      "description": "Another Crab's Treasure",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "epic",
+      "platform_label": "Epic Games Store",
+      "store": "Epic Games Store",
+      "url": "https://store.epicgames.com/fr/p/another-crabs-treasure-643c46",
+      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "price_original": "0",
+      "expires_at": "2026-12-31T16:00:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "Epic Games Store"
     },
     {
       "id": "gamerpower-3886",
@@ -271,6 +271,23 @@
       "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
       "price_original": "$2.99",
       "expires_at": "2027-01-01T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3921",
+      "title": "Anna's Quest (GOG) Giveaway",
+      "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "gog",
+      "platform_label": "GOG",
+      "store": "PC, GOG",
+      "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+      "price_original": "$19.99",
+      "expires_at": "2027-01-02T23:59:00Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
