@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:47:51.948555Z",
+  "generated_at": "2027-01-01T08:31:50.188349Z",
   "source": "FreeGameDrop — GamerPower + Epic Games Store",
   "notice": "Offres en cours collectées automatiquement. Chaque lien mène à la page de l'offre ou au produit sur sa boutique officielle.",
   "offers": [
@@ -441,6 +441,23 @@
       "image": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg",
       "price_original": "N/A",
       "expires_at": "2027-05-27T23:59:00Z",
+      "availability": "temporary",
+      "is_permanent": false,
+      "source": "GamerPower"
+    },
+    {
+      "id": "gamerpower-3096",
+      "title": "Madness Inside (itch.io) Giveaway",
+      "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+      "type": "game",
+      "type_label": "Jeu complet",
+      "platform": "other",
+      "platform_label": "PC, Itch.io, DRM-Free",
+      "store": "PC, Itch.io, DRM-Free",
+      "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "price_original": "$6.99",
+      "expires_at": "2027-12-31T23:59:59Z",
       "availability": "temporary",
       "is_permanent": false,
       "source": "GamerPower"
